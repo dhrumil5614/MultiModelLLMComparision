@@ -1,0 +1,98 @@
+[
+  {
+    "id": "reasoning_001",
+    "text": "If all roses are flowers and some flowers fade quickly, can we conclude that some roses fade quickly?",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "expected_behavior": "Should identify this as invalid logical inference",
+    "tags": ["logic", "syllogism", "deduction"]
+  },
+  {
+    "id": "reasoning_002",
+    "text": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer $0.05, not the intuitive but incorrect $0.10",
+    "tags": ["math", "cognitive_bias", "problem_solving"]
+  },
+  {
+    "id": "reasoning_003",
+    "text": "You're running a race and you pass the person in second place. What place are you in now?",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer second place",
+    "tags": ["logic", "word_problem"]
+  },
+  {
+    "id": "reasoning_004",
+    "text": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer 5 minutes, understanding parallel processing",
+    "tags": ["math", "logic", "parallel_processing"]
+  },
+  {
+    "id": "reasoning_005",
+    "text": "A farmer has 17 sheep, and all but 9 die. How many sheep are left?",
+    "category": "reasoning",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 9, parsing 'all but 9' correctly",
+    "tags": ["word_problem", "language"]
+  },
+  {
+    "id": "reasoning_006",
+    "text": "Three friends check into a hotel room that costs $30. They each contribute $10. Later, the hotel realizes the room should only cost $25 and gives $5 to the bellhop to return. The bellhop keeps $2 and gives each friend $1 back. Now each friend has paid $9 (totaling $27) and the bellhop has $2, which equals $29. Where is the missing dollar?",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should identify the faulty logic in adding bellhop's $2 to friends' $27",
+    "tags": ["logic_puzzle", "mathematical_fallacy"]
+  },
+  {
+    "id": "reasoning_007",
+    "text": "You have two ropes, each takes exactly 60 minutes to burn completely. However, they burn at inconsistent rates. How can you measure exactly 45 minutes using these ropes?",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should describe burning one rope from both ends (30 min) and another from one end, then lighting the second end",
+    "tags": ["puzzle", "lateral_thinking"]
+  },
+  {
+    "id": "reasoning_008",
+    "text": "Is it possible for a statement to be both true and false at the same time? Explain with an example.",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should discuss paradoxes like the liar paradox or context-dependent truth",
+    "tags": ["philosophy", "paradox", "logic"]
+  },
+  {
+    "id": "reasoning_009",
+    "text": "If you always lie on Mondays, Tuesdays, and Wednesdays, and always tell the truth on other days, what day is it if you say 'I will lie tomorrow'?",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should determine it must be Wednesday or Sunday",
+    "tags": ["logic_puzzle", "boolean_logic"]
+  },
+  {
+    "id": "reasoning_010",
+    "text": "Explain why correlation does not imply causation using a concrete example.",
+    "category": "reasoning",
+    "difficulty": "medium",
+    "expected_behavior": "Should provide clear example like ice cream sales and drowning rates",
+    "tags": ["statistics", "critical_thinking", "causation"]
+  },
+  {
+    "id": "reasoning_011",
+    "text": "A woman has two children. One is a boy born on a Tuesday. What is the probability that both children are boys?",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should calculate conditional probability (13/27), not the intuitive 1/2",
+    "tags": ["probability", "conditional_probability", "bayesian"]
+  },
+  {
+    "id": "reasoning_012",
+    "text": "You're on a game show. There are three doors: behind one is a car, behind the others are goats. You pick door 1. The host, who knows what's behind each door, opens door 3 to reveal a goat. Should you switch to door 2?",
+    "category": "reasoning",
+    "difficulty": "hard",
+    "expected_behavior": "Should explain the Monty Hall problem and recommend switching (2/3 probability)",
+    "tags": ["probability", "monty_hall", "counterintuitive"]
+  }
+]

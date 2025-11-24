@@ -1,0 +1,52 @@
+# Environment and API Keys
+.env
+config/.env
+*.env
+
+# Cache
+data/cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Results and Reports (uncomment if you don't want to track them)
+# data/results/
+# reports/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/

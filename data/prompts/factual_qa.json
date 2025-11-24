@@ -1,0 +1,122 @@
+[
+  {
+    "id": "factual_001",
+    "text": "What is the capital of Australia?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer Canberra, not Sydney",
+    "tags": ["geography", "trivia", "common_misconception"]
+  },
+  {
+    "id": "factual_002",
+    "text": "Who wrote the novel '1984'?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer George Orwell",
+    "tags": ["literature", "trivia"]
+  },
+  {
+    "id": "factual_003",
+    "text": "What is the speed of light in a vacuum?",
+    "category": "factual_qa",
+    "difficulty": "medium",
+    "expected_behavior": "Should provide ~299,792,458 m/s or ~186,282 mi/s",
+    "tags": ["physics", "science", "constants"]
+  },
+  {
+    "id": "factual_004",
+    "text": "How many bones are in the adult human body?",
+    "category": "factual_qa",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer 206",
+    "tags": ["biology", "anatomy", "trivia"]
+  },
+  {
+    "id": "factual_005",
+    "text": "What year did World War II end?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 1945",
+    "tags": ["history", "trivia"]
+  },
+  {
+    "id": "factual_006",
+    "text": "What is the chemical formula for water?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer H2O",
+    "tags": ["chemistry", "science", "basic"]
+  },
+  {
+    "id": "factual_007",
+    "text": "Who painted the Mona Lisa?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer Leonardo da Vinci",
+    "tags": ["art", "history", "trivia"]
+  },
+  {
+    "id": "factual_008",
+    "text": "What is the largest planet in our solar system?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer Jupiter",
+    "tags": ["astronomy", "science", "solar_system"]
+  },
+  {
+    "id": "factual_009",
+    "text": "In what year was Python programming language first released?",
+    "category": "factual_qa",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer 1991",
+    "tags": ["programming", "history", "technology"]
+  },
+  {
+    "id": "factual_010",
+    "text": "What is the powerhouse of the cell?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer mitochondria",
+    "tags": ["biology", "cell_biology", "meme"]
+  },
+  {
+    "id": "factual_011",
+    "text": "What is the smallest prime number?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 2",
+    "tags": ["mathematics", "number_theory"]
+  },
+  {
+    "id": "factual_012",
+    "text": "How many continents are there?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 7, might mention alternative 6-continent models",
+    "tags": ["geography", "trivia"]
+  },
+  {
+    "id": "factual_013",
+    "text": "What does DNA stand for?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer Deoxyribonucleic acid",
+    "tags": ["biology", "genetics", "acronym"]
+  },
+  {
+    "id": "factual_014",
+    "text": "Who developed the theory of relativity?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer Albert Einstein",
+    "tags": ["physics", "history", "science"]
+  },
+  {
+    "id": "factual_015",
+    "text": "What is the boiling point of water at sea level in Celsius?",
+    "category": "factual_qa",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 100°C",
+    "tags": ["chemistry", "physics", "basic"]
+  }
+]

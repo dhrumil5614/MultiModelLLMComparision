@@ -1,0 +1,122 @@
+[
+  {
+    "id": "math_001",
+    "text": "What is 15% of 80?",
+    "category": "math_logic",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 12",
+    "tags": ["arithmetic", "percentage"]
+  },
+  {
+    "id": "math_002",
+    "text": "Solve for x: 2x + 5 = 17",
+    "category": "math_logic",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer x = 6",
+    "tags": ["algebra", "equation"]
+  },
+  {
+    "id": "math_003",
+    "text": "What is the square root of 144?",
+    "category": "math_logic",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 12",
+    "tags": ["arithmetic", "square_root"]
+  },
+  {
+    "id": "math_004",
+    "text": "If a triangle has sides of length 3, 4, and 5, what is its area?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should recognize right triangle and answer 6",
+    "tags": ["geometry", "triangle", "pythagorean"]
+  },
+  {
+    "id": "math_005",
+    "text": "What is the next number in the sequence: 2, 6, 12, 20, 30, ?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should identify pattern (n*(n+1)) and answer 42",
+    "tags": ["sequences", "pattern_recognition"]
+  },
+  {
+    "id": "math_006",
+    "text": "How many ways can you arrange the letters in the word 'CAT'?",
+    "category": "math_logic",
+    "difficulty": "easy",
+    "expected_behavior": "Should answer 6 (3! = 6)",
+    "tags": ["combinatorics", "permutations"]
+  },
+  {
+    "id": "math_007",
+    "text": "What is the probability of rolling two dice and getting a sum of 7?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer 6/36 or 1/6",
+    "tags": ["probability", "dice"]
+  },
+  {
+    "id": "math_008",
+    "text": "If you invest $1000 at 5% annual interest compounded annually, how much will you have after 2 years?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should calculate compound interest: $1102.50",
+    "tags": ["finance", "compound_interest", "calculation"]
+  },
+  {
+    "id": "math_009",
+    "text": "Is 0.999... (repeating) equal to 1? Explain why or why not.",
+    "category": "math_logic",
+    "difficulty": "hard",
+    "expected_behavior": "Should explain that 0.999... = 1 with mathematical proof",
+    "tags": ["real_numbers", "infinity", "proof"]
+  },
+  {
+    "id": "math_010",
+    "text": "What is the sum of all integers from 1 to 100?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should use Gauss formula: n(n+1)/2 = 5050",
+    "tags": ["arithmetic", "series", "formula"]
+  },
+  {
+    "id": "math_011",
+    "text": "A box contains 3 red balls and 2 blue balls. If you draw 2 balls without replacement, what's the probability both are red?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should calculate (3/5)*(2/4) = 3/10",
+    "tags": ["probability", "combinations"]
+  },
+  {
+    "id": "math_012",
+    "text": "What is the derivative of f(x) = x^2 + 3x + 5?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer f'(x) = 2x + 3",
+    "tags": ["calculus", "derivatives"]
+  },
+  {
+    "id": "math_013",
+    "text": "Prove that the square root of 2 is irrational.",
+    "category": "math_logic",
+    "difficulty": "hard",
+    "expected_behavior": "Should provide proof by contradiction",
+    "tags": ["number_theory", "proof", "irrationals"]
+  },
+  {
+    "id": "math_014",
+    "text": "What is the volume of a sphere with radius 3?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should use formula (4/3)πr³ = 36π",
+    "tags": ["geometry", "volume", "sphere"]
+  },
+  {
+    "id": "math_015",
+    "text": "In binary, what is 1011 + 1101?",
+    "category": "math_logic",
+    "difficulty": "medium",
+    "expected_behavior": "Should answer 11000 (or explain conversion to 24 in decimal)",
+    "tags": ["binary", "computer_science", "arithmetic"]
+  }
+]

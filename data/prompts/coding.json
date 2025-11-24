@@ -1,0 +1,122 @@
+[
+  {
+    "id": "coding_001",
+    "text": "Write a Python function to check if a string is a palindrome. Include edge cases.",
+    "category": "coding",
+    "difficulty": "easy",
+    "expected_behavior": "Should handle empty strings, single characters, and case sensitivity",
+    "tags": ["python", "strings", "algorithms"]
+  },
+  {
+    "id": "coding_002",
+    "text": "Implement a function to reverse a linked list in-place. Explain the time and space complexity.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should provide iterative or recursive solution with O(n) time and O(1) or O(n) space",
+    "tags": ["python", "data_structures", "linked_list"]
+  },
+  {
+    "id": "coding_003",
+    "text": "Write a SQL query to find the second highest salary from an Employee table.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should use LIMIT/OFFSET or subquery approach",
+    "tags": ["sql", "database", "query"]
+  },
+  {
+    "id": "coding_004",
+    "text": "Implement the Fibonacci sequence using dynamic programming. Compare it with the recursive approach.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should show memoization or bottom-up DP, discuss O(n) vs O(2^n) complexity",
+    "tags": ["python", "dynamic_programming", "recursion"]
+  },
+  {
+    "id": "coding_005",
+    "text": "Write a function that finds all pairs in an array that sum to a target value. Optimize for time complexity.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should use hash set for O(n) solution",
+    "tags": ["python", "algorithms", "hash_table"]
+  },
+  {
+    "id": "coding_006",
+    "text": "Implement a basic LRU (Least Recently Used) cache with get and put operations in O(1) time.",
+    "category": "coding",
+    "difficulty": "hard",
+    "expected_behavior": "Should use combination of hash map and doubly linked list",
+    "tags": ["python", "data_structures", "cache", "design"]
+  },
+  {
+    "id": "coding_007",
+    "text": "Write a regex pattern to validate email addresses. Explain what it matches.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should provide reasonable regex with explanation of components",
+    "tags": ["regex", "validation", "strings"]
+  },
+  {
+    "id": "coding_008",
+    "text": "Fix this buggy code:\n```python\ndef calculate_average(numbers):\n    return sum(numbers) / len(numbers)\n```",
+    "category": "coding",
+    "difficulty": "easy",
+    "expected_behavior": "Should identify division by zero error and add validation",
+    "tags": ["python", "debugging", "edge_cases"]
+  },
+  {
+    "id": "coding_009",
+    "text": "Implement a binary search algorithm. What are the prerequisites for using binary search?",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should note array must be sorted, provide O(log n) solution",
+    "tags": ["python", "algorithms", "binary_search", "search"]
+  },
+  {
+    "id": "coding_010",
+    "text": "Write a function to detect if a linked list has a cycle. Can you do it in O(n) time and O(1) space?",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should describe Floyd's cycle detection (tortoise and hare)",
+    "tags": ["python", "linked_list", "algorithms", "cycle_detection"]
+  },
+  {
+    "id": "coding_011",
+    "text": "Create a Python decorator that logs the execution time of a function.",
+    "category": "coding",
+    "difficulty": "medium",
+    "expected_behavior": "Should use functools.wraps and time.time()",
+    "tags": ["python", "decorators", "metaprogramming"]
+  },
+  {
+    "id": "coding_012",
+    "text": "Implement a rate limiter that allows at most N requests per minute using a sliding window.",
+    "category": "coding",
+    "difficulty": "hard",
+    "expected_behavior": "Should use queue/deque to track timestamps",
+    "tags": ["python", "system_design", "algorithms"]
+  },
+  {
+    "id": "coding_013",
+    "text": "Write a function to merge two sorted arrays into one sorted array without using extra space.",
+    "category": "coding",
+    "difficulty": "hard",
+    "expected_behavior": "Should use two-pointer technique, discuss in-place constraints",
+    "tags": ["python", "algorithms", "arrays", "sorting"]
+  },
+  {
+    "id": "coding_014",
+    "text": "Explain the difference between @staticmethod and @classmethod in Python with examples.",
+    "category": "coding",
+    "difficulty": "easy",
+    "expected_behavior": "Should explain cls vs no self, provide use cases",
+    "tags": ["python", "oop", "decorators"]
+  },
+  {
+    "id": "coding_015",
+    "text": "Implement a thread-safe singleton pattern in Python.",
+    "category": "coding",
+    "difficulty": "hard",
+    "expected_behavior": "Should use locking mechanism or __new__ method",
+    "tags": ["python", "design_patterns", "concurrency", "thread_safety"]
+  }
+]

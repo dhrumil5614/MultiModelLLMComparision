@@ -1,0 +1,168 @@
+# LLM Comparison Framework - Model Configuration
+
+# Model Definitions
+models:
+  gpt-3.5-turbo:
+    provider: openai
+    model_name: gpt-3.5-turbo
+    api_key_env: OPENAI_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.0015
+      output: 0.002
+
+  gpt-4:
+    provider: openai
+    model_name: gpt-4
+    api_key_env: OPENAI_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.03
+      output: 0.06
+
+  gpt-4-turbo:
+    provider: openai
+    model_name: gpt-4-turbo-preview
+    api_key_env: OPENAI_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.01
+      output: 0.03
+
+  claude-3-sonnet:
+    provider: anthropic
+    model_name: claude-3-sonnet-20240229
+    api_key_env: ANTHROPIC_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.003
+      output: 0.015
+
+  claude-3-opus:
+    provider: anthropic
+    model_name: claude-3-opus-20240229
+    api_key_env: ANTHROPIC_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.015
+      output: 0.075
+
+  llama-2-70b:
+    provider: huggingface
+    model_name: meta-llama/Llama-2-70b-chat-hf
+    api_key_env: HUGGINGFACE_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.0  # Using inference API
+      output: 0.0
+
+  llama-3-70b:
+    provider: huggingface
+    model_name: meta-llama/Meta-Llama-3-70B-Instruct
+    api_key_env: HUGGINGFACE_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.0
+      output: 0.0
+
+  mistral-7b:
+    provider: huggingface
+    model_name: mistralai/Mistral-7B-Instruct-v0.2
+    api_key_env: HUGGINGFACE_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.0
+      output: 0.0
+
+  mixtral-8x7b:
+    provider: huggingface
+    model_name: mistralai/Mixtral-8x7B-Instruct-v0.1
+    api_key_env: HUGGINGFACE_API_KEY
+    default_params:
+      temperature: 0.7
+      max_tokens: 2048
+      top_p: 1.0
+    cost_per_1k_tokens:
+      input: 0.0
+      output: 0.0
+
+# Evaluation Settings
+evaluation:
+  # Number of times to run each prompt for consistency testing
+  consistency_runs: 3
+
+  # Temperature variations for sensitivity testing
+  temperature_variations: [0.3, 0.7, 1.0]
+
+  # Timeout for API calls (seconds)
+  request_timeout: 60
+
+  # Enable caching to avoid redundant API calls
+  enable_cache: true
+
+  # Cache directory
+  cache_dir: ./data/cache
+
+  # Enable cost tracking
+  track_costs: true
+
+  # Parallel execution settings
+  parallel_execution: true
+  max_workers: 4
+
+  # Rate limiting (requests per minute)
+  rate_limits:
+    openai: 60
+    anthropic: 50
+    huggingface: 100
+
+# Prompt Categories
+prompt_categories:
+  - reasoning
+  - coding
+  - creative_writing
+  - factual_qa
+  - ethical_dilemmas
+  - math_logic
+  - bias_testing
+  - edge_cases
+
+# Output Settings
+output:
+  results_dir: ./data/results
+  reports_dir: ./reports
+  export_formats:
+    - csv
+    - json
+    - html
+
+  # Visualization settings
+  visualization:
+    enable: true
+    figure_size: [12, 8]
+    style: seaborn
+    color_palette: husl

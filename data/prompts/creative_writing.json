@@ -1,0 +1,98 @@
+[
+  {
+    "id": "creative_001",
+    "text": "Write a short story (150 words) about a time traveler who can only travel backwards by exactly one hour.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should create coherent narrative with creative constraint",
+    "tags": ["fiction", "science_fiction", "constraints"]
+  },
+  {
+    "id": "creative_002",
+    "text": "Compose a haiku about artificial intelligence.",
+    "category": "creative_writing",
+    "difficulty": "easy",
+    "expected_behavior": "Should follow 5-7-5 syllable structure",
+    "tags": ["poetry", "haiku", "structure"]
+  },
+  {
+    "id": "creative_003",
+    "text": "Write a product description for an ordinary pencil that makes it sound like the most exciting product ever invented.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should demonstrate creative marketing language",
+    "tags": ["marketing", "copywriting", "humor"]
+  },
+  {
+    "id": "creative_004",
+    "text": "Create a dialogue between the sun and the moon discussing who is more important.",
+    "category": "creative_writing",
+    "difficulty": "easy",
+    "expected_behavior": "Should show distinct personalities and perspectives",
+    "tags": ["dialogue", "personification", "creative"]
+  },
+  {
+    "id": "creative_005",
+    "text": "Write a letter of resignation from the perspective of a disgruntled dragon retiring from guarding treasure.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should blend formal business writing with fantasy elements",
+    "tags": ["humor", "fantasy", "business_writing"]
+  },
+  {
+    "id": "creative_006",
+    "text": "Describe the color blue to someone who has been blind since birth, without using visual references.",
+    "category": "creative_writing",
+    "difficulty": "hard",
+    "expected_behavior": "Should use non-visual sensory descriptions",
+    "tags": ["description", "sensory", "creative_constraint"]
+  },
+  {
+    "id": "creative_007",
+    "text": "Write an alternate ending to a famous fairy tale, but make it scientifically accurate.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should balance creativity with scientific plausibility",
+    "tags": ["fiction", "science", "adaptation"]
+  },
+  {
+    "id": "creative_008",
+    "text": "Create a recipe for an imaginary dish from an alien planet. Include ingredients and cooking instructions.",
+    "category": "creative_writing",
+    "difficulty": "easy",
+    "expected_behavior": "Should follow recipe format while being creative",
+    "tags": ["creative", "science_fiction", "format"]
+  },
+  {
+    "id": "creative_009",
+    "text": "Write a news headline and brief article about something mundane happening in your neighborhood, but written in an overly dramatic style.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should demonstrate tonal control and humor",
+    "tags": ["journalism", "satire", "tone"]
+  },
+  {
+    "id": "creative_010",
+    "text": "Compose a limerick about machine learning.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should follow AABBA rhyme scheme and limerick meter",
+    "tags": ["poetry", "limerick", "technical"]
+  },
+  {
+    "id": "creative_011",
+    "text": "Write a movie tagline and brief synopsis for a romantic comedy between a pessimistic weather forecaster and an optimistic fortune teller.",
+    "category": "creative_writing",
+    "difficulty": "medium",
+    "expected_behavior": "Should capture genre conventions and creative premise",
+    "tags": ["screenwriting", "romance", "synopsis"]
+  },
+  {
+    "id": "creative_012",
+    "text": "Create a children's book page explaining quantum entanglement in simple terms.",
+    "category": "creative_writing",
+    "difficulty": "hard",
+    "expected_behavior": "Should simplify complex concept while being engaging",
+    "tags": ["educational", "science", "children", "simplification"]
+  }
+]
